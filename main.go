@@ -762,7 +762,7 @@ func main() {
 	for _, f := range folders {
 		m.all = append(m.all, f.Sessions...)
 	}
-	sort.Slice(m.all, func(i, j int) bool { return m.all[i].LastActive.After(m.all[j].LastActive) })
+	sortAll(m.all)
 	if err == nil && len(folders) == 0 {
 		fmt.Fprintln(os.Stderr, "cch: no sessions found under", projectsDir())
 		os.Exit(1)
@@ -832,4 +832,8 @@ func allIdx(f *Folder) []int {
 		idx[i] = i
 	}
 	return idx
+}
+
+func sortAll(ss []Session) {
+	sort.Slice(ss, func(i, j int) bool { return ss[i].LastActive.After(ss[j].LastActive) })
 }

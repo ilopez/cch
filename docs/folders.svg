@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect width="100%" height="100%" rx="8" fill="#1e1e2e"/>
+<circle cx="20" cy="14" r="5" fill="#ff5f57"/>
+<circle cx="38" cy="14" r="5" fill="#febc2e"/>
+<circle cx="56" cy="14" r="5" fill="#28c840"/>
+<g transform="translate(0,22)">
+<text x="14.0" y="27" fill="#5fd7ff" font-weight="bold" xml:space="preserve" textLength="235.2">cch — claude session history</text>
+<text x="14.0" y="45" fill="#808080" font-weight="bold" xml:space="preserve" textLength="58.8">FOLDERS</text>
+<text x="72.8" y="45" fill="#d0d0d0" xml:space="preserve" textLength="294.0">                                   </text>
+<text x="366.8" y="45" fill="#585858" xml:space="preserve" textLength="25.2"> │ </text>
+<text x="392.0" y="45" fill="#5fd7ff" font-weight="bold" xml:space="preserve" textLength="67.2">SESSIONS</text>
+<text x="459.2" y="45" fill="#d0d0d0" xml:space="preserve" textLength="394.8">                                               </text>
+<text x="14.0" y="63" fill="#808080" xml:space="preserve" textLength="294.0">search paths: / · tab: all sessions</text>
+<text x="308.0" y="63" fill="#d0d0d0" xml:space="preserve" textLength="84.0">          </text>
+<text x="392.0" y="63" fill="#808080" xml:space="preserve" textLength="462.0">/mnt/c/work/git/projects/Acme.Billing.Development.Work…</text>
+<rect x="14.0" y="68" width="344.4" height="18" fill="#5fd7ff"/>
+<text x="14.0" y="81" fill="#000000" font-weight="bold" xml:space="preserve" textLength="344.4">4m ago     …Billing.Development.Workspace</text>
+<rect x="358.4" y="68" width="8.4" height="18" fill="#5fd7ff"/>
+<text x="358.4" y="81" fill="#d0d0d0" xml:space="preserve" textLength="8.4"> </text>
+<text x="366.8" y="81" fill="#d0d0d0" xml:space="preserve" textLength="25.2">   </text>
+<text x="392.0" y="81" fill="#d0d0d0" xml:space="preserve" textLength="436.8">4m ago     invoice-export  ship it, then open the PR</text>
+<text x="828.8" y="81" fill="#d0d0d0" xml:space="preserve" textLength="25.2">   </text>
+<text x="14.0" y="99" fill="#d0d0d0" xml:space="preserve" textLength="277.2">40m ago    …Inventory.Development</text>
+<text x="291.2" y="99" fill="#d0d0d0" xml:space="preserve" textLength="100.8">            </text>
+<rect x="392.0" y="86" width="445.2" height="18" fill="#5fd7ff"/>
+<text x="392.0" y="99" fill="#000000" font-weight="bold" xml:space="preserve" textLength="445.2">3h ago     tax-rules       add a test for the zero-r…</text>
+<rect x="837.2" y="86" width="16.8" height="18" fill="#5fd7ff"/>
+<text x="837.2" y="99" fill="#d0d0d0" xml:space="preserve" textLength="16.8">  </text>
+<text x="14.0" y="117" fill="#d0d0d0" xml:space="preserve" textLength="210.0">2h ago     ~/src/dotfiles</text>
+<text x="224.0" y="117" fill="#d0d0d0" xml:space="preserve" textLength="168.0">                    </text>
+<text x="392.0" y="117" fill="#d0d0d0" xml:space="preserve" textLength="445.2">yesterday  ·               why is the nightly sync s…</text>
+<text x="837.2" y="117" fill="#d0d0d0" xml:space="preserve" textLength="16.8">  </text>
+<text x="14.0" y="135" fill="#d0d0d0" xml:space="preserve" textLength="226.8">7h ago     web/Acme.Website</text>
+<text x="240.8" y="135" fill="#d0d0d0" xml:space="preserve" textLength="151.2">                  </text>
+<text x="392.0" y="135" fill="#d0d0d0" xml:space="preserve" textLength="445.2">5d ago     billing-api     rename the endpoint to /v…</text>
+<text x="837.2" y="135" fill="#d0d0d0" xml:space="preserve" textLength="16.8">  </text>
+<text x="14.0" y="153" fill="#d0d0d0" xml:space="preserve" textLength="235.2">yesterday  temp/log-analyzer</text>
+<text x="249.2" y="153" fill="#d0d0d0" xml:space="preserve" textLength="604.8">                                                                        </text>
+<text x="14.0" y="171" fill="#d0d0d0" xml:space="preserve" textLength="260.4">3d ago     Acme.Shipping.Plugin</text>
+<text x="274.4" y="171" fill="#d0d0d0" xml:space="preserve" textLength="579.6">                                                                     </text>
+<text x="14.0" y="189" fill="#d0d0d0" xml:space="preserve" textLength="235.2">12d ago    clients/northwind</text>
+<text x="249.2" y="189" fill="#d0d0d0" xml:space="preserve" textLength="604.8">                                                                        </text>
+<text x="14.0" y="207" fill="#d0d0d0" xml:space="preserve" textLength="840.0">                                                                                                    </text>
+<text x="14.0" y="225" fill="#808080" xml:space="preserve" textLength="495.6">/mnt/c/work/git/projects/Acme.Billing.Development.Workspace</text>
+<text x="14.0" y="243" fill="#808080" xml:space="preserve" textLength="772.8">↑/↓ move   →/enter drill in   ←/h back   / search   tab all sessions   enter resume   q quit</text>
+</g></svg>

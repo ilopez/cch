@@ -5,6 +5,10 @@ Pick a past session and `cch` changes to its folder and runs `claude --resume <i
 
 It reads the session transcripts Claude Code keeps under `~/.claude/projects`.
 
+![Folders view](docs/folders.svg)
+
+![All sessions view (Tab)](docs/all-sessions.svg)
+
 ## Install
 
 ```sh
@@ -60,4 +64,12 @@ year, add this to `~/.claude/settings.json`:
 
 ```json
 { "cleanupPeriodDays": 365 }
+```
+
+## Screenshots
+
+The images above are rendered from made-up demo data, not real sessions:
+
+```sh
+go test -run Screenshot . && python3 docs/ansi2svg.py docs/*.ansi
 ```

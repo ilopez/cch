@@ -1,0 +1,13 @@
+[1;38;5;81mcch — claude session history[0m
+[1;38;5;244mFOLDERS[0m                                   [38;5;240m │ [0m[1;38;5;81mSESSIONS[0m                                               
+[38;5;244msearch paths: / · tab: all sessions[0m          [38;5;244m/mnt/c/work/git/projects/Acme.Billing.Development.Work…[0m
+[1;30;48;5;81m4m ago     …Billing.Development.Workspace[0m[48;5;81m [0m   [38;5;252m4m ago     invoice-export  ship it, then open the PR[0m   
+[38;5;252m40m ago    …Inventory.Development[0m            [1;30;48;5;81m3h ago     tax-rules       add a test for the zero-r…[0m[48;5;81m  [0m
+[38;5;252m2h ago     ~/src/dotfiles[0m                    [38;5;252myesterday  ·               why is the nightly sync s…[0m  
+[38;5;252m7h ago     web/Acme.Website[0m                  [38;5;252m5d ago     billing-api     rename the endpoint to /v…[0m  
+[38;5;252myesterday  temp/log-analyzer[0m                                                                        
+[38;5;252m3d ago     Acme.Shipping.Plugin[0m                                                                     
+[38;5;252m12d ago    clients/northwind[0m                                                                        
+                                                                                                    
+[38;5;244m/mnt/c/work/git/projects/Acme.Billing.Development.Workspace[0m
+[38;5;244m↑/↓ move   →/enter drill in   ←/h back   / search   tab all sessions   enter resume   q quit[0m
