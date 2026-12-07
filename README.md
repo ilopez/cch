@@ -73,3 +73,7 @@ The images above are rendered from made-up demo data, not real sessions:
 ```sh
 go test -run Screenshot . && python3 docs/ansi2svg.py docs/*.ansi
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
